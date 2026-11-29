@@ -18,10 +18,6 @@ If you enable reminders, the extension can display a local notification with the
 
 On an eligible article, choosing **Keep passage link** on a saved word adds that page's address to the word in your local library. Gloss skips query-bearing addresses and pages marked private or noindex. In **My words**, expand the word and choose **Reopen passage** to have your browser find the saved sentence. If the text changes, the link still opens the article. **Forget link** removes the address and keeps the vocabulary and sentence. Removing the word also removes its link.
 
-## Discover
-
-Discover shows a short list of hand-picked articles for each language. The list is included with the extension, so opening Discover contacts no server. Gloss remembers the reading language you chose there in this browser profile. Opening a publisher link visits that publisher normally, without a referrer.
-
 ## Your controls
 
 In Settings, you can disable automatic saving on tap, turn off the on-page review bar and change or disable reminders. To delete a word, open **My words**, select its row and choose **Remove**. Uninstalling Gloss removes its extension storage from that browser profile.
